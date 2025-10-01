@@ -3,8 +3,11 @@
 ## Запуск mongodb и подлючение
 Используется [docker-compose.yml](./docker-compose.yml) файл из репозитория
 
-`$ docker-compose up -d`
-`$ docker exec -it mongodb-hw1 mongosh -u "root" -p "password"`
+```
+$ docker-compose up -d
+
+$ docker exec -it mongodb-hw1 mongosh -u "root" -p "password"
+```
 
 ## Создать коллекцию со случайным количеством элементов
 ```
