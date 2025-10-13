@@ -1,0 +1,13 @@
+services:
+  mongo:
+    image: mongo:8.0
+    container_name: mongodb-hw3
+    restart: always
+    ports:
+      - "27017:27017" # Expose MongoDB on the default port
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: root # Set the admin username
+      MONGO_INITDB_ROOT_PASSWORD: password # Set the admin password
+    volumes:
+      - ./db:/data/db
+      - ./configdb:/data/configdb
