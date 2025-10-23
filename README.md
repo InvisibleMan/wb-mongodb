@@ -5,3 +5,4 @@
 - [ДЗ 2](./hw2/README.md)
 - [ДЗ 3](./hw3/README.md)
 - [ДЗ 4](./hw4/README.md)
+- [ДЗ 5](./hw5/README.md)
